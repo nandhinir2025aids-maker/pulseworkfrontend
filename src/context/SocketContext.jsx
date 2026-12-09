@@ -12,7 +12,7 @@ export const SocketContext = createContext(null);
 
 const getSocketUrl = () => {
   if (import.meta.env.VITE_SOCKET_URL) return import.meta.env.VITE_SOCKET_URL;
-  const apiUrl = import.meta.env.API_URL || 'http://localhost:5000/api';
+  const apiUrl = import.meta.env.API_URL || 'https://pulseworkbackend.onrender.com/';
   return apiUrl.replace(/\/api\/?$/, '');
 };
 
